@@ -53,13 +53,13 @@ test-prompts.json                 四个示例提示词与期望输出
 Claude Code：
 
 ```bash
-git clone https://github.com/ezxj516/geo-report-review.git ~/.claude/skills/mingcha
+git clone https://github.com/ezxj516/mingcha.git ~/.claude/skills/mingcha
 ```
 
 DeepSeek Harness（DSH）：
 
 ```bash
-git clone https://github.com/ezxj516/geo-report-review.git ~/.dsh/skills/mingcha
+git clone https://github.com/ezxj516/mingcha.git ~/.dsh/skills/mingcha
 ```
 
 装好后，新会话说**「明察」**或"审一下这份报告"就会触发。
