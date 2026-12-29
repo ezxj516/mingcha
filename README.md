@@ -1,4 +1,4 @@
-# 明察 · 地质报告审查（geo-report-review）
+# 明察 · 地质报告审查（mingcha）
 
 一个给 AI 编码助手用的**技能（Skill）**：拿到一份地质报告，按固定顺序查完，输出结构化审查意见书，最后给一句"能不能签"。
 
@@ -53,13 +53,13 @@ test-prompts.json                 四个示例提示词与期望输出
 Claude Code：
 
 ```bash
-git clone https://github.com/ezxj516/geo-report-review.git ~/.claude/skills/geo-report-review
+git clone https://github.com/ezxj516/geo-report-review.git ~/.claude/skills/mingcha
 ```
 
 DeepSeek Harness（DSH）：
 
 ```bash
-git clone https://github.com/ezxj516/geo-report-review.git ~/.dsh/skills/geo-report-review
+git clone https://github.com/ezxj516/geo-report-review.git ~/.dsh/skills/mingcha
 ```
 
 装好后，新会话说**「明察」**或"审一下这份报告"就会触发。
